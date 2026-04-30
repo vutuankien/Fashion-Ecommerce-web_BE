@@ -28,7 +28,7 @@ export class InventoryService {
           status: InventoryStatus.ACTIVE,
         },
       });
-    } catch (error) {
+    } catch (error:any) {
       /** kiểm tra lỗi trùng lặp từ prisma */
       if (error.code === 'P2002')
         /** ném lỗi conflict nếu đã tồn tại */

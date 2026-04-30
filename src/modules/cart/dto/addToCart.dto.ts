@@ -4,10 +4,10 @@ import { IsInt, IsNotEmpty, IsString, Min, Max } from 'class-validator';
 export class AddToCartDto {
     @IsString()
     @IsNotEmpty()
-    productVariantId: string;
+    productVariantId!: string;
 
     @IsInt()
     @Min(1)
     @Max(100) // tránh spam
-    quantity: number;
+    quantity!: number;
 }

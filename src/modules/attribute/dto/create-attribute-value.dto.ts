@@ -4,18 +4,17 @@ import { IsOptional, IsString } from 'class-validator';
 export class CreateAttributeValueBodyDto {
     /** Mã định danh của value (ví dụ: "red", "xl") */
     @IsString()
-    code: string;
+    code!: string;
 
     /** Nhãn hiển thị của value (ví dụ: "Đỏ", "XL") */
     @IsString()
-    label: string;
+    label!: string;
 
 }
 
 /** DTO đầy đủ dùng nội bộ trong service (bao gồm cả attributeId từ URL param) */
 export class CreateAttributeValueDto extends CreateAttributeValueBodyDto {
     /** ID của Attribute cha - được gán từ URL param, không validate trong body */
-    @IsOptional()
     @IsString()
-    attributeId: string;
+    attributeId!: string;
 }

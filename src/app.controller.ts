@@ -25,7 +25,7 @@ export class AppController {
       const DATA = this.APP_SERVICE.getHello();
       /** Trả về kết quả thành công */
       return ResponseHelper.Success(DATA, 'Get hello successfully', 200);
-    } /** Khối catch để xử lý lỗi */ catch (error) {
+    } /** Khối catch để xử lý lỗi */ catch (error :any) {
       /** Trả về lỗi nếu có */
       return ResponseHelper.Error(error.message, 500);
     }

@@ -68,7 +68,7 @@ export class FollowShopService implements AbstractFollowShop {
         },
       };
 
-    } catch (error) {
+    } catch (error:any) {
       if (error.code === 'P2002') {
         throw new BadRequestException('Already followed');
       }

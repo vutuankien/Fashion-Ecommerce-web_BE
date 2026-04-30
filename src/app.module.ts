@@ -26,6 +26,8 @@ import { AttributeModule } from './modules/attribute/attribute.module';
 import { CartModule } from './modules/cart/cart.module';
 import { FollowShopModule } from './modules/follow-shop/follow-shop.module';
 import { VoucherModule } from './modules/voucher/voucher.module';
+import { WishlistModule } from './modules/wishlist/wishlist.module';
+import { NotificationModule } from './modules/notification/notification.module';
 
 @Module({
   imports: [
@@ -52,6 +54,8 @@ import { VoucherModule } from './modules/voucher/voucher.module';
     CartModule,
     FollowShopModule,
     VoucherModule,
+    WishlistModule,
+    NotificationModule,
   ],
   controllers: [AppController],
   providers: [AppService],

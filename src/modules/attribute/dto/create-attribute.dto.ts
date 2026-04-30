@@ -4,9 +4,9 @@ import { IsString } from 'class-validator';
 export class CreateAttributeDto {
     /** Mã định danh duy nhất của attribute (ví dụ: "color", "size") */
     @IsString()
-    code: string;
+    code!: string;
 
     /** Kiểu dữ liệu của attribute (ví dụ: "text", "color", "size") */
     @IsString()
-    type: string;
+    type!: string;
 }

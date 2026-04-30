@@ -10,11 +10,11 @@ export class CreateProductDto {
 
     /** Tên sản phẩm */
     @IsString()
-    name: string;
+    name!: string;
 
     /** Loại sản phẩm */
     @IsString()
-    type: string;
+    type!: string;
 
     /** Mô tả sản phẩm */
     @IsString()
@@ -24,7 +24,7 @@ export class CreateProductDto {
     /** Danh sách hình ảnh sản phẩm */
     @IsArray()
     @IsString({each: true})
-    images: string[];
+    images!: string[];
 
     /** Ghi chú sản phẩm */
     @IsString()
@@ -34,7 +34,7 @@ export class CreateProductDto {
     /** Chất liệu sản phẩm */
     @IsArray()
     @IsString({each: true})
-    material: string[];
+    material!: string[];
 
     /** Thương hiệu sản phẩm */
     @IsString()
@@ -68,33 +68,33 @@ export class CreateProductDto {
 
     /** Giá tại quầy */
     @IsNumber()
-    price_at_counter: number;
+    price_at_counter!: number;
 
     /** Giá bán lẻ */
     @IsNumber()
-    retail_price: number;
+    retail_price!: number;
 
     /** Giá khuyến mãi */
     @IsNumber()
-    sale_price: number;
+    sale_price!: number;
 
     /** Số lượng tồn kho */
     @IsNumber()
-    stock: number;
+    stock!: number;
 
     /** ID của kho hàng */
     @IsString()
-    warehouse_id: string;
+    warehouse_id!: string;
 
     /** Danh sách ID nhà cung cấp */
     @IsArray()
     @IsString({each: true})
-    provider_id: string[];
+    provider_id!: string[];
 
     /** Danh sách ID danh mục */
     @IsArray()
     @IsString({each: true})
-    category_ids: string[];
+    category_ids!: string[];
 
     /** Danh sách ID tag */
     @IsArray()

@@ -2,11 +2,11 @@ import { IsString } from "class-validator";
 
 export class CreateTagDto {
     @IsString()
-    name: string
+    name!: string
 }
 
 
 export class deleteTagDto {
     @IsString()
-    id: string
+    id!: string
 }
