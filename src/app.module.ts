@@ -27,7 +27,10 @@ import { CartModule } from './modules/cart/cart.module';
 import { FollowShopModule } from './modules/follow-shop/follow-shop.module';
 import { VoucherModule } from './modules/voucher/voucher.module';
 import { WishlistModule } from './modules/wishlist/wishlist.module';
+<<<<<<< HEAD
 import { NotificationModule } from './modules/notification/notification.module';
+=======
+>>>>>>> c3e22d258e7e0386723b9ea269b29e56c79fae23
 
 @Module({
   imports: [
@@ -55,7 +58,10 @@ import { NotificationModule } from './modules/notification/notification.module';
     FollowShopModule,
     VoucherModule,
     WishlistModule,
+<<<<<<< HEAD
     NotificationModule,
+=======
+>>>>>>> c3e22d258e7e0386723b9ea269b29e56c79fae23
   ],
   controllers: [AppController],
   providers: [AppService],
